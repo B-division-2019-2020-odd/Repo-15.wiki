@@ -7,4 +7,6 @@ ENGINEERING EXPLORATION
    * [vending machine](https://www.britannica.com/topic/vending-machine).
 # DIY projects:
   we have undergone some DIY projects like;
-  * [cardboard popcorn vending machine](https://youtu.be/eHoa0nCsR00)
+  * [cardboard popcorn vending machine](https://youtu.be/eHoa0nCsR00).
+  * [chocolate vending machine ](https://howtomechatronics.com/projects/diy-vending-machine-arduino-based-mechatronics-project/)
+  
