@@ -1,5 +1,5 @@
 ENGINEERING EXPLORATION
-## OUR NEED STATEMENT:
+## NEED STATEMENT:
    A grocery store is facing a shortage of human labour and wishes to install vending machines yo store, measure and 
    dispense consumables like areca nuts, popcorn and certain spices.
 ***
@@ -29,3 +29,8 @@ ENGINEERING EXPLORATION
      *  principle:The operation of this motor works on the principle that unlike poles attract each other and like poles 
         repel each other. When the stator windings are excited with a DC supply, it produces magnetic flux and establishes 
         the North and South poles.[link](https://www.electricaltechnology.org/2016/12/stepper-motor-construction-types-and-modes-of-operation.html)
+  5. A4988 stepper moter
+  6. IR proximity sensor
+    * An IR proximity sensor works by applying a voltage to a pair of IR light emitting diodes (LED's) which in turn, emit 
+      infrared light. This light propagates through the air and once it hits an object it is reflected back towards the 
+       sensor.[link](https://www.g9toengineering.com/AllSaints/infraredproximity.htm)
