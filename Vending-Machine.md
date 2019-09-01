@@ -33,9 +33,11 @@ ENGINEERING EXPLORATION
   6. IR proximity sensor
     * An IR proximity sensor works by applying a voltage to a pair of IR light emitting diodes (LED's) which in turn, emit 
       infrared light. This light propagates through the air and once it hits an object it is reflected back towards the 
-       sensor.[link](https://www.g9toengineering.com/AllSaints/infraredproximity.htm)
+      sensor.[link](https://www.g9toengineering.com/AllSaints/infraredproximity.htm)
   7. buttons
-  8. Micro Limit switch 
-   * Micro limit switches are much smaller in size than an ordinary limit switch. This permits them to be used in small 
-     spaces that would not be accessible to the larger device. The actuating lever of micro limit switch requires only a 
-    small amount of movement to cause the contacts to change position.[link](https://www.yourelectricalguide.com/2017/12/limit-switch-micro-limit-switch-working-application.html)
+  8. Micro Limit switch  
+    * Micro limit switches are much smaller in size than an ordinary limit switch. This permits them to be used in small 
+      spaces that would not be accessible to the larger device. The actuating lever of micro limit switch requires only a 
+      small amount of movement to cause the contacts to change position.[link](https://www.yourelectricalguide.com/2017/12/limit-switch-micro-limit-switch-working-application.html)
+  9. Arduino board
+     
