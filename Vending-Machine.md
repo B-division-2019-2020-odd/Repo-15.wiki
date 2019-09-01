@@ -5,9 +5,11 @@ ENGINEERING EXPLORATION
 ***
 # SOURCE OF INFORMATION
    * [vending machine](https://www.britannica.com/topic/vending-machine).
+      ![vending machine](http://www.popcornvending.co.uk/wp-content/uploads/2015/01/Popcorn-Vending-Front-2.png)
 # DIY projects:
   we have undergone some DIY projects like;
   * [cardboard popcorn vending machine](https://youtu.be/eHoa0nCsR00).
   * [chocolate vending machine ](https://howtomechatronics.com/projects/diy-vending-machine-arduino-based-mechatronics-project/)
   * [audrino based vending machine](https://blog.arduino.cc/2017/11/17/diy-vending-machine-with-arduino/).
-  
+  * [coin op personal vending machine](https://create.arduino.cc/projecthub/comptek4/coin-op-personal-vending-machine-6a8ba9)
+  * 
