@@ -29,4 +29,5 @@ ENGINEERING EXPLORATION
   4. stepper motor NEMA 17
      *  principle:The operation of this motor works on the principle that unlike poles attract each other and like poles 
         repel each other. When the stator windings are excited with a DC supply, it produces magnetic flux and establishes 
-        the North and South poles.[link](https://www.electricaltechnology.org/2016/12/stepper-motor-construction-types-and-modes-of-operation.html)
+        the North and South poles.[link](https://www.electricaltechnology.org/2016/12/stepper-motor-construction-types- 
+         and-modes-of-operation.html)
