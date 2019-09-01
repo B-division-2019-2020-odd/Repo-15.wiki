@@ -1,1 +1,0 @@
-![vending machine](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsXNnK15LkJiaAKxfFVPEoOkUQ4xBVsnabL3vIu_nXKWY7rup4dw)
