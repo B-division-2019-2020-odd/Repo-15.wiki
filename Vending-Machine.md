@@ -5,5 +5,6 @@ ENGINEERING EXPLORATION
 ***
 # SOURCE OF INFORMATION
    * [vending machine](https://www.britannica.com/topic/vending-machine).
-  
-  
+# DIY projects:
+  we have undergone some DIY projects like;
+  * [cardboard popcorn vending machine](https://youtu.be/eHoa0nCsR00)
