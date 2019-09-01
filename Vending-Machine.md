@@ -22,4 +22,11 @@ ENGINEERING EXPLORATION
      *[link](https://electronicsforu.com/resources/learn-electronics/16x2-lcd-pinout-diagram)
   3. 360 degree continuousnrotaton servo motor 
      *  Principle of working :
-Servo motor works on the PWM ( Pulse Width Modulation ) principle, which means its angle of rotation is controlled by the duration of pulse applied to its control PIN. Basically servo motor is made up of DC motor which is controlled by a variable resistor (potentiometer) and some gears.[link ](https://engineering.eckovation.com/servo-motor-types-working-principle-explained/)
+      Servo motor works on the PWM ( Pulse Width Modulation ) principle, which means its angle of rotation is controlled 
+      by the duration of pulse applied to its control PIN. Basically servo motor is made up of DC motor which is 
+      controlled by a variable resistor (potentiometer) and some gears.[link ](https://engineering.eckovation.com/servo- 
+       motor-types-working-principle-explained/)
+  4. stepper motor NEMA 17
+     *  principle:The operation of this motor works on the principle that unlike poles attract each other and like poles 
+        repel each other. When the stator windings are excited with a DC supply, it produces magnetic flux and establishes 
+        the North and South poles.[link](https://www.electricaltechnology.org/2016/12/stepper-motor-construction-types-and-modes-of-operation.html)
