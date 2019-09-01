@@ -12,4 +12,4 @@ ENGINEERING EXPLORATION
   * [chocolate vending machine ](https://howtomechatronics.com/projects/diy-vending-machine-arduino-based-mechatronics-project/)
   * [audrino based vending machine](https://blog.arduino.cc/2017/11/17/diy-vending-machine-with-arduino/).
   * [coin op personal vending machine](https://create.arduino.cc/projecthub/comptek4/coin-op-personal-vending-machine-6a8ba9)
-  * 
+  * [Snacks vending machine](https://www.instructables.com/id/Snack-Vending-Machine-Powered-by-Arduino/)
