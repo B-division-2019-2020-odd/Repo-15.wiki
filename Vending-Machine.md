@@ -6,6 +6,8 @@ ENGINEERING EXPLORATION
 # SOURCE OF INFORMATION
    * [vending machine](https://www.britannica.com/topic/vending-machine).
       ![vending machine](http://www.popcornvending.co.uk/wp-content/uploads/2015/01/Popcorn-Vending-Front-2.png)
+# EXISTING SOLUTIONS TO GIVEN PROBLEM
+  * SURFING INTERNET & WATCHING PROJECT RELATED VIDEOS.
 # DIY projects:
   we have undergone some DIY projects like;
   * [cardboard popcorn vending machine](https://youtu.be/eHoa0nCsR00).
