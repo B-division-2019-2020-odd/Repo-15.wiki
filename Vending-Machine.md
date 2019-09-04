@@ -17,7 +17,17 @@ ENGINEERING EXPLORATION
   * [coin op personal vending machine](https://create.arduino.cc/projecthub/comptek4/coin-op-personal-vending-machine-6a8ba9)
   * [Snacks vending machine](https://www.instructables.com/id/Snack-Vending-Machine-Powered-by-Arduino/)
   * [audrino based vending machine](https://circuitdigest.com/project/arduino-based-vending-machine)
-## THE FOLLOWING COMPONENTS & SUB-COMPONENTS REQUIRED FOR OUR PROJECT:
+# WEBPAGES HELPFUL FOR OUR PROJECT:
+*  YouTube videos
+* Instructables.com
+* mechatronics.com
+* Quora
+* stackexchange.com/electronics
+* Innovation.com
+* forum.arduino.cc
+* Engineersgarage.com
+* forums.adafruit.com
+# THE FOLLOWING COMPONENTS & SUB-COMPONENTS REQUIRED FOR OUR PROJECT:
   1. DC-DC LM2596 BUCK CONVERTER
      * PRINCIPLE: it is a stepdown converter which stepdowns the voltage.
        [link ](https://en.wikipedia.org/wiki/Buck_converter)
