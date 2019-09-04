@@ -63,4 +63,4 @@ ENGINEERING EXPLORATION
 * ![IMAGE](https://cdn.shopify.com/s/files/1/0103/0094/8537/products/limit-switch_1024x1024@2x.jpg?v=1536142024)
   9. Arduino board
 * ![IMAGE](https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRZ1JeeotMNhxW3mN-5BPwEsy_5Kq2NpBitDyInbWCgAbrIN_nxEif5IrBSMXxyhM8E_SweR_cL9y0&usqp=CAc)
-  10. card boards
+  10. card boards.
