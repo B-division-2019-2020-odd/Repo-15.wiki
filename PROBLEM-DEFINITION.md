@@ -22,10 +22,10 @@ ans:4 months
  * measurment of products___function
 ans:yes
 # Problem definition version 1.1
-* A vending machine that is easy to use,more reliable, automatic, fast working, reduce human labor,safe for use.A machine which can store and vend more than a one item, displaying cost and quantity of item taken,and with safe dispensing system.
+* A vending machine that is easy to use,more reliable, automatic, reduce human labor,safe for use.A machine which can store and vend more than a one item, displaying cost and quantity of item taken,and with safe dispensing system.
 
 # Problem definition version 1.2
 * Machine can cost 3500/-, having capacity to bear a weight of 1kg .The machine should be portable, should vend cashew and almond nuts. It must be fast working, aim to reduce human labour, must be safe and easy to use, must display cost and quantity.
 
 # Problem definition version 1.3
-* The vending machine for vending almond and cashew nuts should be safe, easy, automatic and portable. lt should cost at the most 3500/-. It must bear a weight of 1kg .The machine must detect and verify the given code for the item from the user. It must display cost for the item, it must accept money inserted, must validate the amount and dispense the items with display of cost and quantity vended.
+* The vending machine for vending almond and cashew nuts should be safe, easy, automatic and portable. lt should cost at the most 3500/-. It must bear a weight of 1kg .The machine must detect the coins and verify the given code for the item from the user. It must display cost for the item, it must accept money inserted, must validate the amount and dispense the items with display of cost and quantity vended.
