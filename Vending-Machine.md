@@ -78,5 +78,6 @@ Online Market Places:-
 
 2.Flipkart
 
-3.Banggood
+3.Snapdeal
 
+4.tme.com
