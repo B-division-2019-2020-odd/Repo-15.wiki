@@ -21,6 +21,8 @@ ans:yes
 ans:4 months
  * measurment of products___function
 ans:yes
+* portability ?______objective
+ans:yes 
 # Problem definition version 1.1
 * A vending machine that is easy to use,more reliable, automatic, reduce human labor,safe for use.A machine which can store and vend more than a one item, displaying cost and quantity of item taken,and with safe dispensing system.
 
