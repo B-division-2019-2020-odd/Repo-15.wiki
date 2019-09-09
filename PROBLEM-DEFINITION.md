@@ -25,6 +25,8 @@ ans:yes
 ans:yes 
 * Aim of machine manufacturing ?______objective 
  ans; to reduce human labor.
+* sensors?_____function 
+ans: yes, to sense the coins or tokens.
  
 # Problem definition version 1.1
 * Manufacture a vending machine that is easy to use, automatic,portable, reduce human labor,safe for use & with advanced feature .A machine which can store and vend the item, display the cost and quantity of item taken,and with safe dispensing system.
