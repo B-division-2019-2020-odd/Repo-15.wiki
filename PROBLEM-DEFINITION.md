@@ -1,6 +1,6 @@
 ## QUESTIONS-OBJECTIVES, FUNCTIONS,CONSTRAINTS;
 *  How much can it cost?_____constraint
- ANS: ABOUT Rs. 3500	
+ ANS: less than Rs. 3500	
 *  What is the mode of operation?________OBJECTIVE
  ANS: Automatic	-	YES	-
 *  What is the size of the system?____CONSTRAINTS	
