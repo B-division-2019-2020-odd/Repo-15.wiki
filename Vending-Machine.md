@@ -3,9 +3,7 @@ ENGINEERING EXPLORATION
    A grocery store is facing a shortage of human labour and wishes to install vending machines yo store, measure and 
    dispense consumables like areca nuts, popcorn and certain spices.
 ***
-# PROBLEM DEFINITION:
-  A Grocery store is facing a shortage of human labour & wishes to install a vending machine to store ,measure & dispense consumables like areca nuts, popcorn & certain spices ; which should be built under Rs 3000 & its size should be minimum of 3.5 feet in height , & easily usable ; the machine should be completely automatic & should sense the money (like coins) & it should produce the bill recipt & display the action that to be performed.
- 
+
 # SOURCE OF INFORMATION
    * ENCYCLOPEDIA-[vending machine](https://www.britannica.com/topic/vending-machine).
    * BOOKS.
@@ -67,3 +65,18 @@ ENGINEERING EXPLORATION
   9. Arduino board
 * ![IMAGE](https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRZ1JeeotMNhxW3mN-5BPwEsy_5Kq2NpBitDyInbWCgAbrIN_nxEif5IrBSMXxyhM8E_SweR_cL9y0&usqp=CAc)
   10. card boards.
+# 7.Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project.List out at least 5 such observations, for each observation give a brief description with images.
+Local Market Places:-
+1.Eleckzone:Opp to KLE Technological University(BVB COLLEGE), Vidyanagar, Hubli
+
+2.Tweaklabs:Over exploration lab, KLE Technological University, Hubli
+
+3.Sunil Electronics:Durgad Bail, Hubli
+
+Online Market Places:-
+1.Amazon INDIA
+
+2.Flipkart
+
+3.Banggood
+
