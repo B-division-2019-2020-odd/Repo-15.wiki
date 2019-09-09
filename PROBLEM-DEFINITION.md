@@ -32,7 +32,7 @@ ans: yes, to sense the coins or tokens.
 * Manufacture a vending machine that is easy to use, automatic,portable, reduce human labor,safe for use & with advanced feature .A machine which can store and vend the item, display the cost and quantity of item taken,and with safe dispensing system.
 
 # Problem definition version 1.2
-* Machine must be manufactured under the cost 3500/-, having capacity to bear a weight at least  of 1 kg and its size must be less than 1.5 ft ,machine should be manufactured within 4 months .The machine should be portable, should vend spices and areca nuts nuts. It must be automatic, aim to reduce human labor, must be safe and easy to use, must display the tasks .
+* Machine must be manufactured under the cost 3500/-, having capacity to bear a weight at least  of 1 kg and its size must be less than 1.5 ft ,machine should be manufactured within 4 months .The machine should be portable, should vend spices and areca nuts . It must be automatic, aim to reduce human labor, must be safe and easy to use, must display the tasks .
 
 # Problem definition version 1.3
 * The vending machine for vending spices and areca nuts should be safe, easy, automatic and portable. lt should cost at the most 3500/-. It must bear a weight of 1kg .The machine must detect the coins and verify the given code for the item from the user. It must display cost for the item, it must accept coins or tokens inserted, and dispense the items with measuring it then display & indicate the tasks.
