@@ -17,3 +17,11 @@
 |5|PRODUCING MATERIAL|
 |6|PRODUCING REMAINING AMOUNT|
 |7|DISPLAYING TASK|
+
+## FUNCTION TREE :
+        
+# USER AUTHENTICATION ;
+ ACCEPTING PRODUCT CODE -------->VERIFYING PRODUCT CODE--------->ACCEPTING AMOUNT ---->VERIFYING AMOUNT
+                                                                        
+                                                                              DISPLAY THE TASK<-----
+                                               PRODUCE PRODUCT------------------^  ^----------PRODUCE REMAINING AMOUNT
