@@ -1,32 +1,21 @@
 ## QUESTIONS-OBJECTIVES, FUNCTIONS,CONSTRAINTS;
-*  How much can it cost?_____constraint
- ANS: less than Rs. 3500	
-*  What is the mode of operation?________OBJECTIVE
- ANS: Automatic	-	YES	-
-*  What is the size of the system?____CONSTRAINTS	
-ANS; less than 1.5ft in height.
-*  What is the minimum weight it can carry?_____CONSTRAINTS	
-ANS: about 1KG.	
-*  What are the features to be expected?_____OBJECTIVE
-ANS:ADVANCED
-*  Is it safe to use?______OBJECTIVE
-ANS:Yes	
-* Indicators ?____FUNCTION
-ans: yes
-* Display of tasks?____functions
-ans:yes
-* dispense materials?_____function
-ans:yes
-* machine manufacturing time_____constraints
-ans:4 months
- * measurment of products___function
-ans:yes
-* portability ?______objective
-ans:yes 
-* Aim of machine manufacturing ?______objective 
- ans; to reduce human labor.
-* sensors?_____function 
-ans: yes, to sense the coins or tokens.
+|sr.no|QUESTION|O/F/C|ANSWER|
+|--|--|--|--|
+|1| How much can it cost?|constraint|Atmost Rs.3500|	
+|2| What is the mode of operation?|OBJECTIVE|automatic|
+|3|  What is the size of the system?|CONSTRAINT|1.5ft|
+|4| What is the minimum weight it can carry?|CONSTRAINT|atleast 800gms|	
+|5|  What are the features to be expected?|OBJECTIVE|advanced|
+|6|  Is it safe to use?|OBJECTIVE|safe|
+|7| Indicators ?|FUNCTION |yes|
+|8| Display of tasks?|function|yes|
+|9| dispense materials?|function|yes|
+|10| machine manufacturing time?|constraint|4 months|
+|11| measurment of products?|function|yes|
+|12| portability ?|objective|portable|
+|13|Aim of machine manufacturing ?|objective|to reduce human labor| 
+|14| sensors?|function|yes|
+
  
 # Problem definition version 1.1
 * Manufacture a vending machine that is easy to use, automatic,portable, reduce human labor,safe for use & with advanced feature .A machine which can store and vend the item, display the cost and quantity of item taken,and with safe dispensing system.
