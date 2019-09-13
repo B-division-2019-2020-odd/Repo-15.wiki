@@ -46,13 +46,13 @@
 |3|DISPENSE ITEMS|
 |4|ACCEPT INSERTED TOKENS|
 
-*  .The machine must detect the TOKENS and verify the given code for the item from the user. It must display cost for the item, it must accept tokens inserted, and dispense the items with measuring it then display & indicate the tasks.The vending machine for vending spices and areca nuts should be safe, easy, automatic and portable. lt should cost at the most 3500/-. It must bear a weight of 800gms.
+* The machine must detect the TOKENS and verify the given code for the item from the user. It must display cost for the item, it must accept tokens inserted, and dispense the items with measuring it then display & indicate the tasks.The vending machine for vending spices and areca nuts should be safe, easy, automatic and portable. lt should cost at the most 3500/-. It must bear a weight of 800gms.
 ## PCC CHART ;
-|objective|portable|safety|mode of operation||score|
+|objective|portable|safety|aim|automatic|score|
 |--|--|--|--|--|--|
 |portable|-|0|0|0|0|0|
 |safety|1|-|1|1|3|
-|mode of operation|1|0|-|1|2|
-||1|0|0|-|1|
+|aim|1|0|-|1|2|
+|automatic|1|0|0|-|1|
 
 
