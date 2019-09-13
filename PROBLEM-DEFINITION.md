@@ -3,20 +3,23 @@
 |--|--|--|--|
 |1| How much can it cost?|constraint|Atmost Rs.3500|	
 |2| What is the mode of operation?|OBJECTIVE|automatic|
-|3|  What is the size of the system?|CONSTRAINT|1.5ft|
+|3|  What is the size of the system?|CONSTRAINT|1.5*1.5*1 FT|
 |4| What is the minimum weight it can carry?|CONSTRAINT|atleast 800gms|	
-|5|  What are the features to be expected?|OBJECTIVE|advanced|
+|5|  What are the features to be expected?|OBJECTIVE|AUTOMATIC|
 |6|  Is it safe to use?|OBJECTIVE|safe|
 |7| Indicators ?|FUNCTION |yes|
 |8| Display of tasks?|function|yes|
 |9| dispense materials?|function|yes|
 |10| machine manufacturing time?|constraint|4 months|
-|11| measurment of products?|function|yes|
+|11| measurment of product QUANTITY?|function|yes|
 |12| portability ?|objective|portable|
 |13|Aim of machine manufacturing ?|objective|to reduce human labor| 
 |14| sensors?|function|yes|
 
- 
+ ####  LIST OF OBJECTIVES:
+|SL.NO|OBJECTIVES|
+|--|--|
+|1|
 # Problem definition version 1.1
 * Manufacture a vending machine that is easy to use, automatic,portable, reduce human labor,safe for use & with advanced feature .A machine which can store and vend the item, display the cost and quantity of item taken,and with safe dispensing system.
 
