@@ -39,13 +39,20 @@
 * The machine should be portable, should vend spices and areca nuts . It must be automatic, aim to reduce human labor, must be safe and easy to use, must display the tasks .Machine must be manufactured under the cost 3500/-, having capacity to bear a weight at least  of 1 kg and its size must be less than 1.5 ft ,machine should be manufactured within 4 months .
 
 # Problem definition version 1.3
-* The vending machine for vending spices and areca nuts should be safe, easy, automatic and portable. lt should cost at the most 3500/-. It must bear a weight of 1kg .The machine must detect the coins and verify the given code for the item from the user. It must display cost for the item, it must accept coins or tokens inserted, and dispense the items with measuring it then display & indicate the tasks.
+|SL.NO|FUNCTIONS|
+|--|--|
+|1|DETECTION OF TOKENS|
+|2|VERIFICATION OF CODE|
+|3|DISPENSE ITEMS|
+|4|ACCEPT INSERTED TOKENS|
+
+*  .The machine must detect the TOKENS and verify the given code for the item from the user. It must display cost for the item, it must accept tokens inserted, and dispense the items with measuring it then display & indicate the tasks.The vending machine for vending spices and areca nuts should be safe, easy, automatic and portable. lt should cost at the most 3500/-. It must bear a weight of 800gms.
 ## PCC CHART ;
-|objective|portable|safety|mode of operation|features|score|
+|objective|portable|safety|mode of operation||score|
 |--|--|--|--|--|--|
 |portable|-|0|0|0|0|0|
 |safety|1|-|1|1|3|
 |mode of operation|1|0|-|1|2|
-|feature|1|0|0|-|1|
+||1|0|0|-|1|
 
 
