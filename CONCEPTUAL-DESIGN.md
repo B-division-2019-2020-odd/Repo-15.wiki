@@ -9,12 +9,12 @@
 | |* PRODUCT CODE|        | |* DISPLAYING TASK|
 ## USER AUTHENTICATION AND SYSTEM BEHAVIOR: 
 |SR.NO|USER AUTHENTICATION|SYSTEM BEHAVIOR|
+|--|--|--|
 |1|INSERTING TOKEN|* ACCEPTING TOKEN| 
 | |             |* VERIFYING TOKEN|
-## FUNCTION TREE :
-        
-# USER AUTHENTICATION ;
- ACCEPTING PRODUCT CODE -------->VERIFYING PRODUCT CODE--------->ACCEPTING AMOUNT ---->VERIFYING AMOUNT
-                                                                        
-                                                                              DISPLAY THE TASK<-----
-                                               PRODUCE PRODUCT------------------^  ^----------PRODUCE REMAINING AMOUNT
+|2|INSERTING PRODUCT CODE|* ACCEPTING CODE|
+| |      |* VERIFY CODE|
+|3|INSERTING ITEM QUANTITY|* DISPENSE ITEM|
+
+               
+      
