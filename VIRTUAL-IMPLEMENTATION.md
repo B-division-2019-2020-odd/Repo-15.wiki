@@ -1,1 +1,1 @@
-![IR](https://user-images.githubusercontent.com/54529786/70390319-f5352380-19ef-11ea-8296-32ff67109b94.png)![DISPLAY](https://user-images.githubusercontent.com/54529786/70390264-8b1c7e80-19ef-11ea-8d7a-0af139eada8f.png)
+![DC](https://user-images.githubusercontent.com/54529786/70390332-08e08a00-19f0-11ea-82f0-42ab1d23636d.png)![IR](https://user-images.githubusercontent.com/54529786/70390319-f5352380-19ef-11ea-8296-32ff67109b94.png)![DISPLAY](https://user-images.githubusercontent.com/54529786/70390264-8b1c7e80-19ef-11ea-8d7a-0af139eada8f.png)
