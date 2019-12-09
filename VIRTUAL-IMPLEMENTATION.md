@@ -25,3 +25,6 @@
 ![DISPLAY](https://user-images.githubusercontent.com/54529786/70413717-104e7480-1a7e-11ea-860e-5fcdf01218e5.png)
 ### * BUILDING PHASE
 ![LCD](https://user-images.githubusercontent.com/54529786/70413994-cdd96780-1a7e-11ea-9b9f-fddaaa4377cd.png)
+# ASSEMBLY
+* 3D MODEL
+![3D](https://user-images.githubusercontent.com/54529786/70414300-b2229100-1a7f-11ea-9057-2d0b2420c59b.png)
