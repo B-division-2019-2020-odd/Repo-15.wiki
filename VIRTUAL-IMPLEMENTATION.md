@@ -5,7 +5,8 @@
 ![servo](https://user-images.githubusercontent.com/54529786/70411060-2d337980-1a77-11ea-90a9-cd4792f89d1c.png)
 ### * 3D MODEL:
 ![servo](https://user-images.githubusercontent.com/54529786/70411357-f873f200-1a77-11ea-9d3e-c943eaaa333d.png)
-### * Building phase image
+### * Building phase image:
+![servo](https://user-images.githubusercontent.com/54529786/70411480-615b6a00-1a78-11ea-929b-f290cca33e27.png)
 
 ## 2.DISPENSE:
 ### * CIRCUIT DIAGRAM:
