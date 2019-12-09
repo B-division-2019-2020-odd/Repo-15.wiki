@@ -28,3 +28,5 @@
 # ASSEMBLY
 * 3D MODEL
 ![3D](https://user-images.githubusercontent.com/54529786/70414300-b2229100-1a7f-11ea-9057-2d0b2420c59b.png)
+![3D](https://user-images.githubusercontent.com/54529786/70414447-1e04f980-1a80-11ea-9f6d-2bac2b6eb13b.png)
+![3D](https://user-images.githubusercontent.com/54529786/70414493-3e34b880-1a80-11ea-857d-802a3e66a12f.png)
