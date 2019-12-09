@@ -20,5 +20,6 @@
 ### * CIRCUIT DIAGRAM
 ![DISPLAY](https://user-images.githubusercontent.com/54529786/70390264-8b1c7e80-19ef-11ea-8d7a-0af139eada8f.png)
 ### * FLOW CHART
+![https://user-images.githubusercontent.com/54529786/70413826-5dcae180-1a7e-11ea-8569-0a5849e9682a.png](https://user-images.githubusercontent.com/54529786/70413826-5dcae180-1a7e-11ea-8569-0a5849e9682a.png)
 ### * 3D MODEL
 ![DISPLAY](https://user-images.githubusercontent.com/54529786/70413717-104e7480-1a7e-11ea-860e-5fcdf01218e5.png)
