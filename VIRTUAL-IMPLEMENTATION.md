@@ -11,8 +11,12 @@
 ## 2.DISPENSE:
 ### * CIRCUIT DIAGRAM:
 ![DC](https://user-images.githubusercontent.com/54529786/70390332-08e08a00-19f0-11ea-82f0-42ab1d23636d.png)
+![IR](https://user-images.githubusercontent.com/54529786/70390319-f5352380-19ef-11ea-8296-32ff67109b94.png)!
 ### * FLOW CHART
 ![dc](https://user-images.githubusercontent.com/54529786/70412689-61a93480-1a7b-11ea-9ff0-8779b7056640.png)
 ### * 3D MODEL
 ![dc](https://user-images.githubusercontent.com/54529786/70411658-db8bee80-1a78-11ea-8e44-727e701b8f36.png)
-![IR](https://user-images.githubusercontent.com/54529786/70390319-f5352380-19ef-11ea-8296-32ff67109b94.png)![DISPLAY](https://user-images.githubusercontent.com/54529786/70390264-8b1c7e80-19ef-11ea-8d7a-0af139eada8f.png)
+## 3.DISPLAY:
+### * CIRCUIT DIAGRAM
+![DISPLAY](https://user-images.githubusercontent.com/54529786/70390264-8b1c7e80-19ef-11ea-8d7a-0af139eada8f.png)
+### * FLOW CHART
