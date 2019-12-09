@@ -1,0 +1,5 @@
+Our course project is vending machine. Our problem definition was to build a machine which can dispense 1  items. There are 1 containers which can carry weight of the ingredients upto 800 grams. There should be a packing system which should pack or hold the dispensed material. So the solution with which we came was to build a dispensing system which is build by material like foam which can hold maximum weight of the ingredients. The packing system will be conveyor belt. These cups are placed  bellow  dispensing path. The mechanism used for dispensing the item was belt drive mechanism.
+
+The future scope for the machine we built can be seen in hotels, airports, malls. Where we can select the desired item on the digital screen make the payment and get the item. The machine built is totally automatic where there is no human interuption. This makes it fast and more fessible than conventional systems. This can be used at all the places where the crowd or the demand is more because it is quick and user friendly.
+### system
+![sys](https://user-images.githubusercontent.com/54529786/70416949-2eb86e00-1a86-11ea-89d9-6c852f3236da.jpeg)
